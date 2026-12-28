@@ -1,0 +1,591 @@
+{
+  "generated": "2026-12-28T21:23:38.017Z",
+  "range": {
+    "start": "2026-11-28",
+    "end": "2026-12-25",
+    "days": 28
+  },
+  "sources": {
+    "searchConsole": "queried",
+    "analytics": "queried"
+  },
+  "searchConsole": {
+    "site": "sc-domain:crystalsellstoledo.com",
+    "totals": {
+      "clicks": 1,
+      "impressions": 243,
+      "ctr": 0.00411522633744856,
+      "position": 32.14814814814815
+    },
+    "queries": [
+      {
+        "query": "avoiding closing costs when selling in toledo",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "query": "best way to sell a house as is in toledo",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 25.181818181818183
+      },
+      {
+        "query": "crystal sells",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "query": "do you need a realtor to sell a house in ohio",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 92.5
+      },
+      {
+        "query": "how to avoid realtor fees in toledo oh",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 35
+      },
+      {
+        "query": "how to sell a house that needs repairs toledo",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 64.75
+      },
+      {
+        "query": "how to sell my home by owner",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "query": "how to sell my home fast toledo ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "query": "how to sell my house fast near me",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "query": "how to sell rental property toledo ohio",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 78.33333333333333
+      },
+      {
+        "query": "sell a house quickly without agent toledo ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45
+      },
+      {
+        "query": "sell home for sale by owner",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "query": "sell house as is toledo oh",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 21.41176470588235
+      },
+      {
+        "query": "sell house as is toledo with tenants",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 43.75
+      },
+      {
+        "query": "sell house in foreclosure toledo",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "query": "sell house needing repairs toledo",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 51
+      },
+      {
+        "query": "sell house without agent ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 88
+      },
+      {
+        "query": "sell house without repairs toledo",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 17.666666666666668
+      },
+      {
+        "query": "sell my house as is toledo oh",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "query": "sell my house as is toledo ohio",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "query": "sell my house foreclosure toledo ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 47
+      },
+      {
+        "query": "sell my house toledo",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 44.714285714285715
+      },
+      {
+        "query": "sell my house toledo ohio",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 32.3
+      },
+      {
+        "query": "sell my house without a realtor toledo",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 43
+      },
+      {
+        "query": "sell my house without agent in ohio",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 29.4
+      },
+      {
+        "query": "sell my house without agent ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 73
+      },
+      {
+        "query": "sell my house without realtor in toledo ohio",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "query": "sell my property fast toledo ohio",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 53
+      },
+      {
+        "query": "sell vacant house toledo ohio",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "query": "sell vacant property toledo ohio",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 55.142857142857146
+      },
+      {
+        "query": "sell your home",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "query": "sell your house",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 13
+      },
+      {
+        "query": "sellers agents toledo oh",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 51
+      },
+      {
+        "query": "selling a house in toledo oh",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 20.666666666666668
+      },
+      {
+        "query": "selling a house that wont pass inspection in toledo",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 61.25
+      },
+      {
+        "query": "selling home in crystal springs",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 73.75
+      },
+      {
+        "query": "selling houses",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "query": "where can i list my house for sale by owner",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      }
+    ],
+    "pages": [
+      {
+        "page": "https://crystalsellstoledo.com/home-value",
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 12.916666666666666
+      },
+      {
+        "page": "https://crystalsellstoledo.com/privacy",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 8
+      },
+      {
+        "page": "https://crystalsellstoledo.com/",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 14.89655172413793
+      },
+      {
+        "page": "https://crystalsellstoledo.com/43551-seller-review",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 20.833333333333332
+      },
+      {
+        "page": "https://crystalsellstoledo.com/communications-terms",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 7.454545454545454
+      },
+      {
+        "page": "https://crystalsellstoledo.com/sell",
+        "clicks": 0,
+        "impressions": 32,
+        "ctr": 0,
+        "position": 51.4375
+      },
+      {
+        "page": "https://crystalsellstoledo.com/sell-house-without-agent-toledo",
+        "clicks": 0,
+        "impressions": 151,
+        "ctr": 0,
+        "position": 36.62251655629139
+      },
+      {
+        "page": "https://crystalsellstoledo.com/sms-privacy",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 5.25
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 39.38461538461539
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 48.09090909090909
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 0,
+        "impressions": 32,
+        "ctr": 0,
+        "position": 42.625
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 11.333333333333334
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 28.666666666666668
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 54.69230769230769
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 63.75
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 36
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 12.590909090909092
+      },
+      {
+        "date": "2026-12-09",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 34.69230769230769
+      },
+      {
+        "date": "2026-12-10",
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 36.6
+      },
+      {
+        "date": "2026-12-11",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 26
+      },
+      {
+        "date": "2026-12-12",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 25
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 36.44444444444444
+      },
+      {
+        "date": "2026-12-15",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 15.25
+      },
+      {
+        "date": "2026-12-16",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 11.666666666666666
+      },
+      {
+        "date": "2026-12-17",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 30.6
+      },
+      {
+        "date": "2026-12-18",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 34.77777777777778
+      },
+      {
+        "date": "2026-12-19",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 39
+      },
+      {
+        "date": "2026-12-20",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 14.6
+      },
+      {
+        "date": "2026-12-21",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 14.571428571428571
+      },
+      {
+        "date": "2026-12-22",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 21.8
+      },
+      {
+        "date": "2026-12-23",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 28.77777777777778
+      },
+      {
+        "date": "2026-12-24",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 33.55555555555556
+      },
+      {
+        "date": "2026-12-25",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 35.55555555555556
+      }
+    ],
+    "anonymisedImpressions": 95
+  },
+  "analytics": {
+    "property": "552286907",
+    "totals": {
+      "sessions": 4,
+      "users": 3,
+      "keyEvents": 0
+    },
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 2,
+        "users": 1,
+        "keyEvents": 0
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 1,
+        "users": 1,
+        "keyEvents": 0
+      },
+      {
+        "channel": "Referral",
+        "sessions": 1,
+        "users": 1,
+        "keyEvents": 0
+      }
+    ],
+    "landingPages": [
+      {
+        "page": "/about",
+        "sessions": 2,
+        "keyEvents": 0
+      },
+      {
+        "page": "/",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "page": "/privacy",
+        "sessions": 1,
+        "keyEvents": 0
+      }
+    ]
+  }
+}
